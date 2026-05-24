@@ -14,6 +14,7 @@ import { CreateTicketDto, UpdateTicketDto, AddDependencyDto } from './dto';
 import { AuditLogService } from '../audit-log/audit-log.service';
 import {
   AuditAction,
+  ActorType,
   EntityType,
   UserRole,
   TicketStatus,
@@ -479,7 +480,7 @@ export class TicketsService {
         action: AuditAction.UPDATE,
         entityType: EntityType.TICKET,
         entityId: ticket.id,
-        actor: 'SYSTEM' as any,
+        actor: ActorType.SYSTEM,
         changes: { priority: { old: ticket.priority, new: newPriority } },
       });
 

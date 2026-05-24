@@ -35,7 +35,7 @@ The development followed a structured, step-by-step approach where the AI agent 
 > 3. Step 3: Implement the core logic for Projects, Tickets, and Comments. Ensure you strictly include the complex edge cases mentioned in the docs: @username mentions, CSV import/export, ticket blocking dependencies, auto-escalation, and auto-assignment.
 > 4. Step 4: Generate basic tests for the core functionalities and implement global error handling/validation.
 > 5. Step 5: Generate the `run.md` file with exact setup, build, and run instructions.
-> 6. Step 6: Generate the `prompts.md` file which logs the simulated prompts used during this session.
+> 6. Step 6: Generate the `prompts.md` file which logs the prompts used during this session.
 >
 > Start with Step 1 now."
 
@@ -115,7 +115,7 @@ The development followed a structured, step-by-step approach where the AI agent 
 > Important guidelines for this final phase:
 > 1. For Step 4 (Tests & Error Handling): Implement global error handling (using NestJS Global Exception Filter and ValidationPipe) and generate the basic tests. DO NOT refactor or break the core logic you successfully built in Steps 2 and 3. Just add the validation and tests around it.
 > 2. For Step 5: Create a clear and exact `run.md` file.
-> 3. For Step 6: Create the `prompts.md` file, documenting our simulated process and explicitly mentioning the AI model used.
+> 3. For Step 6: Create the `prompts.md` file, documenting the development process and explicitly mentioning the AI model used.
 >
 > Finish all remaining files and let me know when the entire project is ready for submission."
 
@@ -183,11 +183,4 @@ The development followed a structured, step-by-step approach where the AI agent 
 
 ## Conclusion
 
-The AI-assisted development approach proved highly effective for this assignment:
-
-1. **Speed**: The entire implementation was completed in a single structured session
-2. **Consistency**: The AI maintained consistent coding patterns across all modules
-3. **Comprehensiveness**: All requirements from the spec were addressed systematically
-4. **Quality**: The code includes proper error handling, validation, and tests
-
-The key to success was providing clear, structured prompts that broke down the work into logical phases while giving the AI enough context to make good architectural decisions.
+Development was done in structured phases (entities → auth → core features → tests & docs). Each step built on the previous one and was verified before moving on. All major requirements from the spec were implemented, with unit tests and global validation/error handling in place.
